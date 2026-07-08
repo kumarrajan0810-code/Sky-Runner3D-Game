@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive 3D Character Viewer" />
+  <title>3D Character Viewer — Premium UI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-content">
+      <div class="title-container">
+        <img src="/Logo/3D%20Game%20Logo.png" alt="Sky Runner Logo" class="game-logo" />
+      </div>
+
+      <div class="loader-progress-wrapper">
+        <h2 class="loader-subtitle">SYSTEM BOOT // ASSET INITIALIZATION</h2>
+        <div class="loader-bar-container">
+          <div class="loader-bar" id="loading-bar"></div>
+        </div>
+        <div class="loader-status-row">
+          <span class="loader-percent" id="loading-percent">0%</span>
+          <span class="loader-status">LOADING...</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Canvas Container -->
+  <div id="canvas-container"></div>
+
+
+
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
